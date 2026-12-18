@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>commonkind.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet" />
+  
+  <!-- Firebase SDK (compat for simplicity) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="#" class="logo">
+      <span class="logo-icon">✦</span>
+      commonkind.
+    </a>
+    <nav>
+      <a href="#mission">Our mission</a>
+      <a href="#causes">Active causes</a>
+      <a href="#supporters">Supporters</a>
+      <button class="btn-donate">♡ Donate now</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Small acts<br>lead to<br>Big Change.</h1>
+      <p>We bring people together to fund practical, community-led solutions for a fairer and kinder world.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">Explore causes →</button>
+        <button class="btn-secondary">Our mission</button>
+      </div>
+    </div>
+    <div class="hero-image"></div>
+  </section>
+
+  <!-- STATS (populated by JS) -->
+  <div class="stats" id="stats-container">
+    <div class="loading">Loading impact numbers…</div>
+  </div>
+
+  <!-- ACTIVE CAUSES -->
+  <section class="section" id="causes">
+    <h2 class="section-title">Active causes</h2>
+    <div class="causes-grid" id="causes-container">
+      <div class="loading">Loading causes…</div>
+    </div>
+  </section>
+
+  <!-- RECENT SUPPORTERS -->
+  <section class="supporters-section" id="supporters">
+    <div class="supporters-inner">
+      <div class="supporters-left">
+        <h2>Recent supporters</h2>
+        <p>Behind every good thing is someone who chose to help. Thank you for showing up.</p>
+        <button class="btn-join">♡ Join our supporters</button>
+      </div>
+      <div class="supporters-list" id="supporters-container">
+        <div class="loading">Loading supporters…</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 Commonkind</span>
+    <a href="#" class="logo">
+      <span class="logo-icon">✦</span>
+      commonkind.
+    </a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
